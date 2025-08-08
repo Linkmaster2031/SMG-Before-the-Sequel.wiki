@@ -1,1 +1,0 @@
-This is where all the blue coin guides will be stored!
