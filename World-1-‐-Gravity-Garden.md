@@ -4,7 +4,8 @@ This is the Gravity Garden Wiki Page! As a base, this is how World Pages will be
 
 As we fly from Peach's Castle to the Forgotten Memory Galaxy, you may recognize something about it. 
 That's right! Multiple sections from the past and one from the future have returned!
-As you defeat Fiery Dino Pirahna
+As you defeat Fiery Dino Pirahna, you'll fly back to a new Hubworld.
+
 Blue Coins:
 1. Inside of the Warp Pipe on the House
 2. Kill the Spiky Piranha Plant by the Tower
